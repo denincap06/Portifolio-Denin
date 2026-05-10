@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Definição para .HTML -->
+
+<html lang="pt-BR">
+<!--  Definição para idioma da página (selecionado português Brasil)-->
+
+<head>
+    <!--  Inclusão de caracteres especiais e acentos -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site funcionar corretamente em celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Meu Portfólio</title>
+
+    <!-- Conecta o arquivo CSS ao HTML -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Tudo que aparecer no site fica dentro do body -->
+
+    <!-- Cabeçalho da página -->
+    <header>
+
+        <!-- Área de navegação/menu -->
+        <nav>
+
+            <!-- Lista do menu -->
+            <ul>
+
+                <!-- Item da lista -->
+                <li>
+
+                    <!-- Link para a seção "sobre" -->
+                    <a href="#sobre">Sobre Mim</a>
+
+                </li>
+
+                <!-- Item da lista -->
+                <li>
+
+                    <!-- Link para a seção "formacao" -->
+                    <a href="#formacao">Formação</a>
+
+                </li>
+
+                <!-- Item da lista -->
+                <li>
+
+                    <!-- Link para a seção "portfolio" -->
+                    <a href="#portfolio">Portfólio</a>
+
+                </li>
+
+                <!-- Item da lista -->
+                <li>
+
+                    <!-- Link para a seção "contato" -->
+                    <a href="#contato">Contato</a>
+
+                </li>
+
+            </ul>
+
+            <!-- Botão para trocar o tema do site -->
+            <button id="temaBtn">
+
+                <!-- Emoji da lua -->
+                🌓
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- Seção SOBRE MIM -->
+    <section id="sobre">
+
+        <!-- Título da seção SOBRE MIM -->
+        <h1>Sobre Mim</h1>
+
+        <!-- Texto da seção SOBRE MIM-->
+        <p>
+            Meu nome é Denis Machado.<br>
+            Moro em Poços de Caldas MG.<br>
+            Sou estudante e gosto de tecnologia e suas possibilidades.<br>
+            E pretendo me tornar um programador.<br>
+            
+        </p>
+
+    </section>
+
+    <!-- Seção FORMAÇÃO -->
+    <section id="formacao">
+
+        <!-- Título da seção FORMAÇÃO-->
+        <h1>Formação</h1>
+
+        <!-- Texto da seção FORMAÇÃO-->
+        <p>
+            Curso básico de computação.<br>
+            Curso de Ciência da Computação.
+        </p>
+
+    </section>
+
+    <!-- Seção PORTFÓLIO -->
+    <section id="portfolio">
+
+        <!-- Título da seção PORTFÓLIO-->
+        <h1>Portfólio</h1>
+
+        <!-- Texto da seção PORTFÓLIO-->
+        <p>
+            Projeto utilizando HTML, CSS e JavaScript.
+        </p>
+
+    </section>
+
+    <!-- Seção CONTATO -->
+    <section id="contato">
+
+        <!-- Título da seção CONTATO-->
+        <h1>Contato</h1>
+
+        <!-- Formulário da seção CONTATO-->
+        <form id="formulario">
+
+            <!-- Campo para digitar o nome -->
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome"
+            >
+
+            <!-- Campo para digitar email -->
+            <input
+                type="email"
+                id="email"
+                placeholder="E-mail"
+            >
+
+            <!-- Campo de mensagem  -->
+            <textarea
+                id="mensagem"
+                placeholder="Mensagem"
+            ></textarea>
+
+            <!-- Botão de enviar -->
+            <button type="submit">
+
+                Enviar
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

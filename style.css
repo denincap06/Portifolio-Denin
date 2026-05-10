@@ -1,0 +1,283 @@
+/* ------------------------------------- */
+/* RESET GERAL */
+/* ------------------------------------- */
+
+/* 
+O seletor "*" significa TODOS os elementos da página
+*/
+
+*{
+
+    /* Remove margens automáticas */
+    margin: 0;
+
+    /* Remove espaçamentos internos */
+    padding: 0;
+
+    /*
+    Faz largura e altura funcionarem melhor
+    Muito usado em sites profissionais
+    */
+    box-sizing: border-box;
+}
+
+/* ------------------------------------- */
+/* CORPO DO SITE */
+/* ------------------------------------- */
+
+/* 
+body representa toda a área visível do site
+*/
+
+body{
+
+    /* Fonte do texto */
+    font-family: Arial, sans-serif;
+
+    /* Cor de fundo */
+    background-color:white;
+
+    /* Cor do texto */
+    color: black;
+
+    /*
+    Cria animação suave nas mudanças
+    Exemplo:
+    troca de tema claro/escuro
+    */
+    transition: 0.3s;
+}
+
+/* ------------------------------------- */
+/* MENU SUPERIOR */
+/* ------------------------------------- */
+
+/* Cabeçalho do site */
+header{
+
+    /* Cor de fundo escura */
+    background-color: black;
+
+    /* Espaçamento interno */
+    padding: 15px;
+
+    /*
+    Deixa o menu fixo no topo
+    Mesmo rolando a página
+    */
+    position: fixed;
+
+    /* Faz ocupar toda largura */
+    width: 100%;
+
+    /* Cola no topo */
+    top: 0;
+}
+
+/* Área de navegação */
+nav{
+
+    /* Organiza itens lado a lado */
+    display: flex;
+
+    /*
+    Espaço entre os itens
+    Um vai para esquerda
+    Outro para direita
+    */
+    justify-content: space-between;
+
+    /* Alinha itens verticalmente */
+    align-items: center;
+}
+
+/* Lista do menu */
+nav ul{
+
+    /* Coloca os itens em linha */
+    display: flex;
+
+    /* Remove bolinhas da lista */
+    list-style: none;
+
+    /* Espaço entre os links */
+    gap: 20px;
+}
+
+/* Links do menu */
+nav a{
+
+    /* Cor branca */
+    color: white;
+
+    /* Remove sublinhado */
+    text-decoration: none;
+
+    /* Texto em negrito */
+    font-weight: bold;
+}
+
+/* Quando passa o mouse */
+nav a:hover{
+
+    /* Troca cor do link */
+    color: blue;
+}
+
+/* ------------------------------------- */
+/* SEÇÕES */
+/* ------------------------------------- */
+
+/* Todas as sections */
+section{
+
+    /*
+    Espaçamento interno
+
+    100px = cima/baixo
+    40px = lados
+    */
+    padding: 100px 40px;
+
+    /*
+    Altura mínima da tela inteira
+    vh = altura da tela
+    */
+    min-height: 100vh;
+}
+
+/* Títulos */
+h1{
+
+    /* Espaço abaixo do título */
+    margin-bottom: 20px;
+}
+
+/* ------------------------------------- */
+/* PAGINAS */
+/* ------------------------------------- */
+
+/* Classe paginas */
+.paginas{
+
+    /* Fundo branco */
+    background-color: white;
+
+    /* Espaço interno */
+    padding: 20px;
+
+    /* Espaço abaixo */
+    margin-bottom: 20px;
+
+    /* Bordas arredondadas */
+    border-radius: 10px;
+}
+
+/* ------------------------------------- */
+/* FORMULÁRIO */
+/* ------------------------------------- */
+
+/* Formulário */
+form{
+
+    /* Organiza em coluna */
+    display: flex;
+
+    /* Itens um embaixo do outro */
+    flex-direction: column;
+
+    /* Largura máxima */
+    max-width: 500px;
+}
+
+/* Inputs e textarea */
+input,
+textarea{
+
+    /* Espaço abaixo */
+    margin-bottom: 15px;
+
+    /* Espaço interno */
+    padding: 10px;
+
+    /* Bordas arredondadas */
+    border-radius: 5px;
+
+    /* Borda cinza */
+    border: 1px solid white;
+}
+
+/* Botões */
+button{
+
+    /* Espaço interno */
+    padding: 10px;
+
+    /* Remove borda */
+    border: none;
+
+    /* Cor de fundo */
+    background-color: black;
+
+    /* Cor do texto */
+    color: white;
+
+    /* Muda cursor para mãozinha */
+    cursor: pointer;
+
+    /* Borda arredondada */
+    border-radius: 5px;
+}
+
+/* Hover do botão */
+button:hover{
+
+    /* Troca cor */
+    background-color: blue;
+}
+
+/* ------------------------------------- */
+/* TEMA ESCURO */
+/* ------------------------------------- */
+
+/* 
+Quando existir a classe "escuro"
+no body
+*/
+
+.escuro{
+
+    /* Fundo escuro */
+    background-color: black;
+
+    /* Texto branco */
+    color: white;
+}
+
+/* Paginas no tema escuro */
+.escuro .paginas{
+
+    /* Fundo mais escuro */
+    background-color: black;
+}
+/* ===================================== */
+/* RESPONSIVIDADE */
+/* ===================================== */
+
+@media screen and (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section{
+        padding: 120px 20px;
+    }
+
+}
